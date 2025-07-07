@@ -8,7 +8,10 @@ class CannonBall {
     this.image = loadImage("./assets/cannonball.png");
     World.add(world, this.body);
   }
-
+  
+  shoot(){
+    
+  }
 
   display() 
   {
