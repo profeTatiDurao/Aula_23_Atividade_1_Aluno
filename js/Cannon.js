@@ -11,10 +11,10 @@ class Cannon {
   display() {
     
     push();
-    translate(this.x, this.y);
+   //
     rotate(this.angle);
     imageMode(CENTER);
-    image(this.cannon_image, 0, 0, this.width, this.height);
+    image(this.cannon_image, this.x, this.y, this.width, this.height);
     pop();
     image(this.cannon_base, 70, 20, 200, 200);
     noFill();
